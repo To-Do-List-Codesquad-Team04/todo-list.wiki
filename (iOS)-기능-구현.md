@@ -23,3 +23,14 @@
 * 카드를 왼쪽으로 스와이프하면 삭제 버튼이 나온다.
 * 삭제 버튼을 누르면 카드가 삭제된다.
 * 배지 카운트가 1 내려간다.
+
+## 4. 카드 이동 (Drag and Drop)
+### 같은 리스트 내 위아래 이동
+![move_card_same_table](https://user-images.githubusercontent.com/56751259/114822398-f3a61780-9dfc-11eb-8220-308163f29b54.gif)
+
+### 다른 리스트로 이동
+![move_card_different_table](https://user-images.githubusercontent.com/56751259/114823692-d4a88500-9dfe-11eb-8088-5685740d230b.gif)
+
+* 이동하려는 카드를 꾹 누르면 카드가 살짝 커지면서 주변에 음영이 생긴다.
+* 카드를 다른 위치로 끌면 카드가 살짝 투명해진다.
+* 카드가 출발한 위치에는 카드의 잔상(`placeholder`)이 생긴다. 이동이 완료되면 잔상은 사라진다.
