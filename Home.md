@@ -6,10 +6,10 @@
 
 ## API URL convention
 - CREATE
-  - POST "/cards"
+  - `POST "/cards"`
 - READ
-  - GET "/cards"
+  - `GET "/cards"`
 - UPDATE
-  - UPDATE "/cards/{id}"
+  - `UPDATE "/cards/{id}"`
 - DELETE
-  - DELETE "/cards/{id}"
+  - `DELETE "/cards/{id}"`
