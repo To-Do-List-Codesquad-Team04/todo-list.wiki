@@ -6,13 +6,33 @@
 
 
 ## TodoList 설계
-<controller>
-
-<domain>
-Card
+### domain
+#### Card
 - 주요 프로퍼티 : `Long id`, `String title`, `String contents`, `LocalDateTime datetime`, `Status status`
-- 내부 클래스 : `enum Status`
+#### enum Status
+- Card의 내부 클래스
   - `deleted`, `todo`, `doing`, `done`
+### Dto
+#### CardDto
+- DB에 데이터를 넣고 뺄 때 사용하기 위해 DTO 생성
+#### CardList
+- API에서 객체로 반환하기 위해 별도의 클래스로 리스트를 생성
+### controller
+#### CardController
+- CRUD 구현을 위한 GET, POST, PUT, DELETE 맵핑
+- 실제 로직은 CardService로 분리
+### service
+#### CardService
+- CRUD 로직 구현
+- 생성된 CardRepository를 주입받아 사용
+### repository
+#### CardRepository
+- `CrudRepository<Card, Long>`을 extend
+- Read 메서드는 쿼리문을 이용해 DB에서 직접 조회
+```java
+@Query("select * from card c where not c.status = 'DELETED'")
+    List<Card> findByStatusIsNotDeleted();
+```
 
 
 
