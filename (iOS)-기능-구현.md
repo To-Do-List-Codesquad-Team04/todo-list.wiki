@@ -1,5 +1,11 @@
 # iOS 기능 구현 사항📱
 
+### [Table of contents]
+1. [메인화면](https://github.com/To-Do-List-Codesquad-Team04/todo-list/wiki/(iOS)-기능-구현#1-메인화면)
+2. [새로운 카드 등록](https://github.com/To-Do-List-Codesquad-Team04/todo-list/wiki/(iOS)-기능-구현#2-새로운-카드-등록)
+3. [카드 삭제](https://github.com/To-Do-List-Codesquad-Team04/todo-list/wiki/(iOS)-기능-구현#3-카드-삭제)
+4. [카드 이동 (Drag and Drop)](https://github.com/To-Do-List-Codesquad-Team04/todo-list/wiki/(iOS)-기능-구현#4-카드-이동-drag-and-drop)
+
 ## 1. 메인화면
 <img src="https://user-images.githubusercontent.com/56751259/114805725-7370b980-9dde-11eb-87b6-494f736dbe3a.png" alt="mainUI" width="796"/>
 
