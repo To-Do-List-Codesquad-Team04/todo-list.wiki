@@ -1,11 +1,13 @@
 # BE 기능 구현
 [Starve, Bibi]
+
 👭기본 CRUD 기능 중심으로 구현했습니다.
 
-[github 저장소 링크](https://github.com/To-Do-List-Codesquad-Team04/todo-list/tree/mysqlConnect)
+> 👩‍💻[github 저장소 링크](https://github.com/To-Do-List-Codesquad-Team04/todo-list/tree/mysqlConnect)
 
 
 ## TodoList 설계
+
 ### domain
 #### Card
 - 주요 프로퍼티 : `Long id`, `String title`, `String contents`, `LocalDateTime datetime`, `Status status`
@@ -35,6 +37,7 @@
 ```
 
 
-
 ## DB 설계
-- MySQL에 todoList 데이터베이스, CARD 테이블로 구현했습니다.
+- MySQL에 `todoList` 데이터베이스, `CARD` 테이블로 구현했습니다.
+
+![image](https://user-images.githubusercontent.com/67407678/114841383-bb113880-9e12-11eb-9b7a-6116eebb0216.png)
