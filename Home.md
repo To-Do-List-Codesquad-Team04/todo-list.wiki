@@ -11,6 +11,8 @@
 
 ❓ 어떤 것을 만들었나요?
 - 📱 iOS 
+  - A
+  - B
 - 💻 BE 
   - Spring Boot, Todo Card의 CRUD 기능을 하는 스프링 애플리케이션
   - MySQL, Todo Card를 저장하는 데이터베이스
