@@ -6,13 +6,13 @@
 💻 BE : Bibi, Starve
 
 ❓ 무엇을 의도했나요?
-- 📱 iOS : 
+- 📱 iOS : BE에서 만들어주신 API를 최대한 반영해서 화면에서 보여주기
 - 💻 BE : 투두리스트의 기본 기능이 오류 없이 잘 동작하는 서버 제공하기
 
 ❓ 어떤 것을 만들었나요?
 - 📱 iOS 
-  - A
-  - B
+  - 
+  - 
 - 💻 BE 
   - Spring Boot, Todo Card의 CRUD 기능을 하는 스프링 애플리케이션
   - MySQL, Todo Card를 저장하는 데이터베이스
