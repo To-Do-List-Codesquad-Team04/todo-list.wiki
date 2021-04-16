@@ -1,10 +1,10 @@
+💁‍♀️백엔드반의 [Starve, Bibi]가 담당했습니다.
+
 # BE 기능 구현
-[Starve, Bibi]
-
 👭기본 CRUD 기능 중심으로 구현했습니다.
+> 💻[배포 링크](http://13.125.136.48:8080/cards)
 
-> 👩‍💻[github 저장소 링크](https://github.com/To-Do-List-Codesquad-Team04/todo-list/tree/mysqlConnect)
-
+> 👩‍💻[프로젝트 저장소 링크](https://github.com/To-Do-List-Codesquad-Team04/todo-list/tree/mysqlConnect)
 
 ## TodoList 설계
 
@@ -39,5 +39,5 @@
 
 ## DB 설계
 - MySQL에 `todoList` 데이터베이스, `CARD` 테이블로 구현했습니다.
-
+- DB 테이블 예시 이미지  
 ![image](https://user-images.githubusercontent.com/67407678/114841383-bb113880-9e12-11eb-9b7a-6116eebb0216.png)
